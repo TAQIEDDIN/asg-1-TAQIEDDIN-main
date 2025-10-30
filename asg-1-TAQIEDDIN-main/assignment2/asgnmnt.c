@@ -114,7 +114,7 @@ void findTimeQuick(void (*sortFunc)(int[], int, int), int arr[], int n, const ch
     free(copy);
 }
 
-// (ör: mergeSort)
+// (ör: mergeSort);;;
 void findTimeMerge(void (*sortFunc)(int[], int, int), int arr[], int n, const char *name) {
     int *copy = (int*)malloc(n * sizeof(int));
     for (int i = 0; i < n; i++) copy[i] = arr[i];
